@@ -1,14 +1,4 @@
 {
-  "24-11-2026": [
-    "AVIA.JK",
-    "BREN.JK",
-    "CPRO.JK",
-    "ELSA.JK",
-    "FWCT.JK",
-    "MBMA.JK",
-    "NCKL.JK",
-    "SDMU.JK"
-  ],
   "25-11-2026": [
     "ARTO.JK",
     "BBCA.JK",
@@ -69,5 +59,23 @@
     "PTMP.JK",
     "SRTG.JK",
     "UNTR.JK"
+  ],
+  "01-12-2026": [
+    "ADRO.JK",
+    "AMMN.JK",
+    "BTEK.JK",
+    "BUMI.JK",
+    "CMRY.JK",
+    "CPIN.JK",
+    "CUAN.JK",
+    "ELSA.JK",
+    "GSMF.JK",
+    "KIJA.JK",
+    "MDKA.JK",
+    "NISP.JK",
+    "PTBA.JK",
+    "SSIA.JK",
+    "TLKM.JK",
+    "WIFI.JK"
   ]
 }
