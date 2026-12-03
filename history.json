@@ -1,22 +1,4 @@
 {
-  "26-11-2026": [
-    "AVIA.JK",
-    "BANK.JK",
-    "BBHI.JK",
-    "BBTN.JK",
-    "BMRI.JK",
-    "BNGA.JK",
-    "BPTR.JK",
-    "BSDE.JK",
-    "BYAN.JK",
-    "FWCT.JK",
-    "ISAT.JK",
-    "MSIN.JK",
-    "SAPX.JK",
-    "TBIG.JK",
-    "TLKM.JK",
-    "UNVR.JK"
-  ],
   "27-11-2026": [
     "CITY.JK",
     "GSMF.JK",
@@ -67,5 +49,20 @@
     "KREN.JK",
     "PTBA.JK",
     "SAME.JK"
+  ],
+  "03-12-2026": [
+    "BANK.JK",
+    "BRPT.JK",
+    "CHEM.JK",
+    "ESSA.JK",
+    "INDY.JK",
+    "IRSX.JK",
+    "JSMR.JK",
+    "KBLV.JK",
+    "MPMX.JK",
+    "MUTU.JK",
+    "SIDO.JK",
+    "TINS.JK",
+    "TPIA.JK"
   ]
 }
