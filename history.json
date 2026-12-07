@@ -1,22 +1,4 @@
 {
-  "01-12-2026": [
-    "ADRO.JK",
-    "AMMN.JK",
-    "BTEK.JK",
-    "BUMI.JK",
-    "CMRY.JK",
-    "CPIN.JK",
-    "CUAN.JK",
-    "ELSA.JK",
-    "GSMF.JK",
-    "KIJA.JK",
-    "MDKA.JK",
-    "NISP.JK",
-    "PTBA.JK",
-    "SSIA.JK",
-    "TLKM.JK",
-    "WIFI.JK"
-  ],
   "02-12-2026": [
     "BANK.JK",
     "BBMD.JK",
@@ -58,5 +40,14 @@
     "SIDO.JK",
     "TINS.JK",
     "TPIA.JK"
+  ],
+  "08-12-2026": [
+    "ADMR.JK",
+    "BEKS.JK",
+    "ERAA.JK",
+    "EXCL.JK",
+    "PSAB.JK",
+    "SQMI.JK",
+    "TAXI.JK"
   ]
 }
