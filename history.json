@@ -1,19 +1,4 @@
 {
-  "03-12-2026": [
-    "BANK.JK",
-    "BRPT.JK",
-    "CHEM.JK",
-    "ESSA.JK",
-    "INDY.JK",
-    "IRSX.JK",
-    "JSMR.JK",
-    "KBLV.JK",
-    "MPMX.JK",
-    "MUTU.JK",
-    "SIDO.JK",
-    "TINS.JK",
-    "TPIA.JK"
-  ],
   "05-12-2026": [
     "BANK.JK",
     "BRPT.JK",
@@ -46,5 +31,8 @@
     "PSAB.JK",
     "SQMI.JK",
     "TAXI.JK"
+  ],
+  "10-12-2026": [
+    "BEKS.JK"
   ]
 }
