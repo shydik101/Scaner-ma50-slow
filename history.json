@@ -1,13 +1,4 @@
 {
-  "08-12-2026": [
-    "ADMR.JK",
-    "BEKS.JK",
-    "ERAA.JK",
-    "EXCL.JK",
-    "PSAB.JK",
-    "SQMI.JK",
-    "TAXI.JK"
-  ],
   "09-12-2026": [
     "ADMR.JK",
     "BEKS.JK",
@@ -30,6 +21,9 @@
     "KLBF.JK",
     "MINA.JK",
     "MSIN.JK",
+    "SAPX.JK"
+  ],
+  "15-12-2026": [
     "SAPX.JK"
   ]
 }
