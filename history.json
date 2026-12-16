@@ -1,7 +1,4 @@
 {
-  "10-12-2026": [
-    "BEKS.JK"
-  ],
   "11-12-2026": [
     "BPTR.JK",
     "SAME.JK"
@@ -21,5 +18,10 @@
     "FILM.JK",
     "IATA.JK",
     "PWON.JK"
+  ],
+  "17-12-2026": [
+    "BSSR.JK",
+    "SAME.JK",
+    "SAPX.JK"
   ]
 }
