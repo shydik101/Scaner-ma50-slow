@@ -1,8 +1,4 @@
 {
-  "11-12-2026": [
-    "BPTR.JK",
-    "SAME.JK"
-  ],
   "12-12-2026": [
     "ACES.JK",
     "DMMX.JK",
@@ -30,6 +26,21 @@
     "MYOR.JK",
     "PWON.JK",
     "SAME.JK",
+    "SAPX.JK"
+  ],
+  "18-12-2026": [
+    "AVIA.JK",
+    "BBCA.JK",
+    "BBMD.JK",
+    "BBRI.JK",
+    "BMRI.JK",
+    "BSSR.JK",
+    "BUVA.JK",
+    "INCO.JK",
+    "INDF.JK",
+    "KLBF.JK",
+    "MINA.JK",
+    "RAJA.JK",
     "SAPX.JK"
   ]
 }
