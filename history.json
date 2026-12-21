@@ -1,15 +1,4 @@
 {
-  "12-12-2026": [
-    "ACES.JK",
-    "DMMX.JK",
-    "KLBF.JK",
-    "MINA.JK",
-    "MSIN.JK",
-    "SAPX.JK"
-  ],
-  "15-12-2026": [
-    "SAPX.JK"
-  ],
   "16-12-2026": [
     "FILM.JK",
     "IATA.JK",
@@ -29,6 +18,21 @@
     "SAPX.JK"
   ],
   "18-12-2026": [
+    "AVIA.JK",
+    "BBCA.JK",
+    "BBMD.JK",
+    "BBRI.JK",
+    "BMRI.JK",
+    "BSSR.JK",
+    "BUVA.JK",
+    "INCO.JK",
+    "INDF.JK",
+    "KLBF.JK",
+    "MINA.JK",
+    "RAJA.JK",
+    "SAPX.JK"
+  ],
+  "22-12-2026": [
     "AVIA.JK",
     "BBCA.JK",
     "BBMD.JK",
