@@ -1,9 +1,4 @@
 {
-  "16-12-2026": [
-    "FILM.JK",
-    "IATA.JK",
-    "PWON.JK"
-  ],
   "17-12-2026": [
     "AMMN.JK",
     "ASLI.JK",
@@ -54,5 +49,14 @@
     "RAJA.JK",
     "SAPX.JK",
     "TPIA.JK"
+  ],
+  "23-12-2026": [
+    "ASII.JK",
+    "BUVA.JK",
+    "CITY.JK",
+    "CMRY.JK",
+    "GEMS.JK",
+    "PTRO.JK",
+    "SIDO.JK"
   ]
 }
