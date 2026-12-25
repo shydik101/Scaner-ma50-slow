@@ -1,19 +1,4 @@
 {
-  "18-12-2026": [
-    "AVIA.JK",
-    "BBCA.JK",
-    "BBMD.JK",
-    "BBRI.JK",
-    "BMRI.JK",
-    "BSSR.JK",
-    "BUVA.JK",
-    "INCO.JK",
-    "INDF.JK",
-    "KLBF.JK",
-    "MINA.JK",
-    "RAJA.JK",
-    "SAPX.JK"
-  ],
   "22-12-2026": [
     "AVIA.JK",
     "BBCA.JK",
@@ -47,6 +32,15 @@
     "SIDO.JK"
   ],
   "24-12-2026": [
+    "ASII.JK",
+    "BUVA.JK",
+    "CITY.JK",
+    "CMRY.JK",
+    "GEMS.JK",
+    "PTRO.JK",
+    "SIDO.JK"
+  ],
+  "25-12-2026": [
     "ASII.JK",
     "BUVA.JK",
     "CITY.JK",
