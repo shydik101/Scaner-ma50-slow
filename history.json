@@ -1,13 +1,4 @@
 {
-  "25-12-2026": [
-    "ASII.JK",
-    "BUVA.JK",
-    "CITY.JK",
-    "CMRY.JK",
-    "GEMS.JK",
-    "PTRO.JK",
-    "SIDO.JK"
-  ],
   "29-12-2026": [
     "ASII.JK",
     "BUVA.JK",
@@ -34,5 +25,15 @@
     "EXCL.JK",
     "ISAT.JK",
     "MYOR.JK"
+  ],
+  "01-01-2027": [
+    "BANK.JK",
+    "BEKS.JK",
+    "BSSR.JK",
+    "CBDK.JK",
+    "IRSX.JK",
+    "MPMX.JK",
+    "SSIA.JK",
+    "TPIA.JK"
   ]
 }
